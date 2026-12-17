@@ -1,0 +1,14 @@
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild -list -workspace /Users/runner/work/WeatherDelphinuscrossborderTaldz/WeatherDelphinuscrossborderTaldz/WeatherDelphinuscrossborderTaldz.xcworkspace
+
+Information about workspace "WeatherDelphinuscrossborderTaldz":
+    Schemes:
+        AppSubscriptionKit
+        Pods-WeatherDelphinuscrossborderTaldz
+        Pods-WeatherDelphinuscrossborderTaldz_Test
+        Pods-WeatherDelphinuscrossborderTaldzTests
+        UMCommon
+        UMDevice
+        WeatherDelphinuscrossborderTaldz
+        WeatherDelphinuscrossborderTaldz_Test
+

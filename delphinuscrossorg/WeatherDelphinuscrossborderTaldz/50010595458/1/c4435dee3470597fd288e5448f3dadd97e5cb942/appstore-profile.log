@@ -1,0 +1,6 @@
+Bundle ID 资源匹配：com.ryqz.whmn.bfjn -> 856636Z5B6
+证书查询结果：1 个 [ 'DISTRIBUTION' ]
+签名 profile 新建：bundleId=com.ryqz.whmn.bfjn profile=appstore-com.ryqz.whmn.bfjn-20261217082958245 [id=K9TLNJP9DT] uuid=2e70e219-b155-4135-9862-71d793fb4c6e
+签名明细：主应用 WeatherDelphinuscrossborderTaldz (com.ryqz.whmn.bfjn) App ID 已注册，已自动创建描述文件。能力待核对，工程要求：com.apple.developer.weatherkit、App Groups（group.com.delphinus.dcb）、Keychain Sharing
+签名预检待核对：主应用 WeatherDelphinuscrossborderTaldz (com.ryqz.whmn.bfjn) 待核对权限 com.apple.developer.weatherkit
+签名 bundleIds: com.ryqz.whmn.bfjn(appstoreconnect, uuid=2e70e219-b155-4135-9862-71d793fb4c6e)

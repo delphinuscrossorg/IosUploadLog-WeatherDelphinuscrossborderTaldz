@@ -1,0 +1,1 @@
+/Users/runner/work/WeatherDelphinuscrossborderTaldz/WeatherDelphinuscrossborderTaldz/WeatherDelphinuscrossborderTaldz.xcodeproj: error: Provisioning profile "appstore-com.ryqz.whmn.bfjn-20261217082958245" doesn't include the com.apple.developer.weatherkit entitlement. (in target 'WeatherDelphinuscrossborderTaldz' from project 'WeatherDelphinuscrossborderTaldz')
